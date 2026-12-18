@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
-import { Download, Share2, Instagram, MessageCircle } from "lucide-react";
+import { Download, Share2, Camera, MessageCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface SharecardBuilderProps {
@@ -193,7 +193,7 @@ export default function SharecardBuilder({
         {/* Quick Share */}
         <div className="flex items-center justify-center gap-4 pt-2">
           <Button variant="ghost" size="icon" className="rounded-full">
-            <Instagram className="w-5 h-5" />
+            <Camera className="w-5 h-5" />
           </Button>
           <Button variant="ghost" size="icon" className="rounded-full">
             <MessageCircle className="w-5 h-5" />
