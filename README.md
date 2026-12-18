@@ -55,7 +55,7 @@ style-snap/
 ## Getting started
 
 ```bash
-npm install
+npm ci --include=dev
 npm run dev
 ```
 
